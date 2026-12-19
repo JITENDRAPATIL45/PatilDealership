@@ -1,0 +1,117 @@
+﻿@model List<PatilDealership.Models.Car>
+@{
+    var brandName = ViewData["BrandName"] as string ?? "Cars";
+    ViewData["Title"] = brandName;
+    ViewData["ActiveMenu"] = "Brands";
+}
+
+<section>
+    <div class="container p-3">
+        <div class="row">
+            @foreach (var car in Model)
+            {
+                <div class="col-md-3 mb-3">
+                    <div class="car-card" style="width: 100%;">
+                        <img src="~/images/@car.MainImage" class="card-img-top" alt="@car.Name" />
+                        <div class="car-card-body">
+                            <h3 class="card-title">@car.Name</h3>
+                            <p class="card-text">@car.Description</p>
+                            <p class="car-price">Price: @car.Price</p>
+                            <button type="button" class="btn primary-btn"
+                                    data-bs-toggle="modal" data-bs-target="#@car.ModalId">
+                                View more
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Dynamic Modals -->
+@foreach (var car in Model)
+{
+    <div class="modal fade" id="@car.ModalId" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable modal-xl">
+            <div class="modal-content">
+                <div class="modal-header secondary-bg">
+                    <h1 class="modal-title fs-5 secondary-text">@car.Name</h1>
+                    <button type="button" class="btn-close third-bg" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <img src="~/images/@car.MainImage" class="img-fluid img-radius" alt="@car.Name" />
+                            </div>
+                            <div class="col-md-6">
+                                <h3>@car.Name</h3>
+                                <ul>
+                                    <li>Engine: @car.Engine</li>
+                                    <li>Power: @car.Power</li>
+                                    <li>Torque: @car.Torque</li>
+                                    <li>0–100 km/h: @car.ZeroToHundred</li>
+                                    <li>Top Speed: @car.TopSpeed</li>
+                                    <li>Transmission: @car.Transmission</li>
+                                    <li>Drive: @car.Drive</li>
+                                    <li>Fuel: @car.Fuel</li>
+                                    <li>Seats: @car.Seats</li>
+                                    <li>Body: @car.BodyType</li>
+                                    <li class="car-price">Price: @car.Price</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4"><img src="~/images/@car.GalleryImage1" class="img-fluid" alt="@car.Name 1" /></div>
+                            <div class="col-md-4"><img src="~/images/@car.GalleryImage2" class="img-fluid" alt="@car.Name 2" /></div>
+                            <div class="col-md-4"><img src="~/images/@car.GalleryImage3" class="img-fluid" alt="@car.Name 3" /></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer secondary-bg">
+                    <button type="button" class="btn primary-btn"
+                            data-bs-toggle="modal" data-bs-target="#book_meeting"
+                            onclick="document.getElementById('carNameInput').value='@car.Name'">
+                        Book Meeting
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Shared Book Meeting Modal -->
+<div class="modal fade" id="book_meeting" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <form asp-controller="Home" asp-action="BookMeeting" method="post">
+            <input type="hidden" name="returnBrand" value="@brandName" />
+            <input type="hidden" name="CarName" id="carNameInput" />
+            <div class="modal-content">
+                <div class="modal-header secondary-bg">
+                    <h1 class="modal-title fs-5 secondary-text">Book Meeting</h1>
+                    <button type="button" class="btn-close third-bg" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label secondary-text">Full Name</label>
+                        <input name="FullName" type="text" class="form-control" placeholder="Enter Full Name" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label secondary-text">Email address</label>
+                        <input name="Email" type="email" class="form-control" placeholder="example@gmail.com" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label secondary-text">Select Date and Time</label>
+                        <input name="PreferredDateTime" type="datetime-local" class="form-control" />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label secondary-text">Comments</label>
+                        <textarea name="Comments" class="form-control" rows="3"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer secondary-bg">
+                    <button type="submit" class="btn primary-btn">Book Meeting</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
