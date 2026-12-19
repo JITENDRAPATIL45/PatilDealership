@@ -37,7 +37,7 @@
                                 Brands
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item text-nav secondary-text" asp-controller="Home" asp-action="Brand" asp-route-id="BMW">BMW</a></li>
+                                <li><a class="dropdown-item text-nav secondary-text" asp-controller="Home" asp-action="Brand" asp-route-id="BMW">BMW</a>
                                 <li><a class="dropdown-item text-nav secondary-text" asp-controller="Home" asp-action="Brand" asp-route-id="Mercedes">Mercedes-Benz</a></li>
                                 <li><a class="dropdown-item text-nav secondary-text" asp-controller="Home" asp-action="Brand" asp-route-id="Bugatti">Bugatti</a></li>
                                 <li><a class="dropdown-item text-nav secondary-text" asp-controller="Home" asp-action="Brand" asp-route-id="Tata">Tata</a></li>
@@ -54,6 +54,10 @@
                         <li class="nav-item">
                             <a class="nav-link text-nav secondary-text @(ViewData["ActiveMenu"] as string == "Contact" ? "active-menu" : "")"
                                asp-controller="Home" asp-action="Contact">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-nav secondary-text @(ViewData["ActiveMenu"] as string == "Inquiries" ? "active-menu" : "")"
+                               asp-controller="Home" asp-action="Inquiries">Inquiries</a>
                         </li>
                     </ul>
                 </div>
@@ -80,7 +84,6 @@
                 </div>
             </div>
         }
-
         @RenderBody()
     </main>
 

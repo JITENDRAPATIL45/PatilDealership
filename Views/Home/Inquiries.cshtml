@@ -1,0 +1,63 @@
+﻿@{
+    ViewData["Title"] = "Saved Inquiries & Bookings";
+    var contacts = ViewBag.Contacts as List<PatilDealership.Models.ContactMessage> ?? new();
+    var meetings = ViewBag.Meetings as List<PatilDealership.Models.MeetingBooking> ?? new();
+}
+
+<section class="container my-5">
+    <h2 class="primary-text mb-3">Meeting Bookings</h2>
+    <div class="table-responsive mb-5">
+        <table class="table table-striped table-bordered">
+            <thead class="secondary-bg secondary-text">
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Car</th>
+                    <th>Preferred Date</th>
+                    <th>Comments</th>
+                    <th>Submitted On</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in meetings)
+                {
+                    <tr>
+                        <td>@item.FullName</td>
+                        <td>@item.Email</td>
+                        <td>@(item.CarName ?? "-")</td>
+                        <td>@(item.PreferredDateTime?.ToString("dd MMM yyyy, hh:mm tt") ?? "-")</td>
+                        <td>@(item.Comments ?? "-")</td>
+                        <td>@item.CreatedAt.ToString("dd MMM yyyy, hh:mm tt")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="primary-text mb-3">Contact Messages</h2>
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead class="secondary-bg secondary-text">
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>City</th>
+                    <th>Comments</th>
+                    <th>Submitted On</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in contacts)
+                {
+                    <tr>
+                        <td>@item.FullName</td>
+                        <td>@item.Email</td>
+                        <td>@(item.City ?? "-")</td>
+                        <td>@(item.Comments ?? "-")</td>
+                        <td>@item.CreatedAt.ToString("dd MMM yyyy, hh:mm tt")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
