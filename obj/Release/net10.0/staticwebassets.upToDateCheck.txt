@@ -1,0 +1,202 @@
+wwwroot\css\style.css
+wwwroot\favicon.ico
+wwwroot\images\1788269837958.png
+wwwroot\images\best_deals.png
+wwwroot\images\BMW 330 Li .png
+wwwroot\images\BMW 330 Li 1.png
+wwwroot\images\BMW 330 Li 2.png
+wwwroot\images\BMW 330 Li 3.png
+wwwroot\images\bmw logo.png
+wwwroot\images\BMW M2 1.png
+wwwroot\images\BMW M2 2.png
+wwwroot\images\BMW M2 3.png
+wwwroot\images\BMW M2.png
+wwwroot\images\BMW M4 1.png
+wwwroot\images\BMW M4 2.png
+wwwroot\images\BMW M4 3.png
+wwwroot\images\BMW M4.png
+wwwroot\images\BMW M5 1.png
+wwwroot\images\BMW M5 2.png
+wwwroot\images\BMW M5 3.png
+wwwroot\images\BMW M5.png
+wwwroot\images\Bugatti bolide 1.png
+wwwroot\images\Bugatti bolide 2.png
+wwwroot\images\Bugatti bolide 3.png
+wwwroot\images\Bugatti bolide.png
+wwwroot\images\Bugatti Chiron 1.png
+wwwroot\images\Bugatti Chiron 2.png
+wwwroot\images\Bugatti Chiron 3.png
+wwwroot\images\Bugatti Chiron.png
+wwwroot\images\bugatti la voiture noire.png
+wwwroot\images\bugatti la voiture noire1.png
+wwwroot\images\bugatti la voiture noire2.png
+wwwroot\images\bugatti la voiture noire3.png
+wwwroot\images\bugatti logo.png
+wwwroot\images\bugatti mistral.png
+wwwroot\images\bugatti mistral1.png
+wwwroot\images\bugatti mistral2.png
+wwwroot\images\bugatti mistral3.png
+wwwroot\images\cover.png
+wwwroot\images\cover1.png
+wwwroot\images\logo.png
+wwwroot\images\Mercedes AMG C63 1.png
+wwwroot\images\Mercedes AMG C63 2.png
+wwwroot\images\Mercedes AMG C63 3.png
+wwwroot\images\mercedes AMG c63.png
+wwwroot\images\Mercedes AMG GT Coupe 1.png
+wwwroot\images\Mercedes AMG GT Coupe 2.png
+wwwroot\images\Mercedes AMG GT Coupe 3.png
+wwwroot\images\Mercedes AMG GT Coupe.png
+wwwroot\images\mercedes G-Wagon 1.png
+wwwroot\images\mercedes G-Wagon 2.png
+wwwroot\images\mercedes G-Wagon 3.png
+wwwroot\images\mercedes G-Wagon.png
+wwwroot\images\Mercedes Logo.png
+wwwroot\images\Mercedes-Benz AMG SL55 1.png
+wwwroot\images\Mercedes-Benz AMG SL55 2.png
+wwwroot\images\Mercedes-Benz AMG SL55 3.png
+wwwroot\images\Mercedes-Benz AMG SL55.png
+wwwroot\images\new_cars.png
+wwwroot\images\premium_cars.png
+wwwroot\images\Tata Curvv 1.png
+wwwroot\images\Tata Curvv 2.png
+wwwroot\images\Tata Curvv 3.png
+wwwroot\images\Tata Curvv.png
+wwwroot\images\Tata Logo.png
+wwwroot\images\tata nexon 1.png
+wwwroot\images\tata nexon 2.png
+wwwroot\images\tata nexon 3.png
+wwwroot\images\tata nexon.png
+wwwroot\images\Tata punch 1.png
+wwwroot\images\Tata punch 2.png
+wwwroot\images\Tata punch 3.png
+wwwroot\images\Tata punch.png
+wwwroot\images\Tata sierra 1.png
+wwwroot\images\Tata sierra 2.png
+wwwroot\images\Tata sierra 3.png
+wwwroot\images\Tata sierra.png
+wwwroot\images\used_cars.png
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\video\videoplayback (2).mp4
+F:\PatilDealership project\PatilDealership\wwwroot\css\style.css
+F:\PatilDealership project\PatilDealership\wwwroot\favicon.ico
+F:\PatilDealership project\PatilDealership\wwwroot\js\site.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation\dist\additional-methods.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery-validation\LICENSE.md
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.min.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.slim.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.slim.min.js
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\dist\jquery.slim.min.map
+F:\PatilDealership project\PatilDealership\wwwroot\lib\jquery\LICENSE.txt
