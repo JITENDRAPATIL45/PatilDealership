@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "F:\\PatilDealership project\\PatilDealership\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\models\\inquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:models\\inquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\models\\inquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:models\\inquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\models\\cardata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:models\\cardata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A91A2785-0C1E-7478-DC54-CC3DED2A6B62}|PatilDealership.csproj|f:\\patildealership project\\patildealership\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -52,17 +52,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "F:\\PatilDealership project\\PatilDealership\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-22T12:44:16.723Z",
               "EditorCaption": "",
@@ -116,13 +116,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "F:\\PatilDealership project\\PatilDealership\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T17:28:13.844Z",
               "EditorCaption": "",
@@ -130,13 +130,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Inquiry.cs",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\Models\\Inquiry.cs",
               "RelativeDocumentMoniker": "Models\\Inquiry.cs",
               "ToolTip": "F:\\PatilDealership project\\PatilDealership\\Models\\Inquiry.cs",
               "RelativeToolTip": "Models\\Inquiry.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T16:44:52.201Z",
               "EditorCaption": "",
@@ -144,7 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "CarData.cs",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\Models\\CarData.cs",
               "RelativeDocumentMoniker": "Models\\CarData.cs",
@@ -153,7 +153,6 @@
               "ViewState": "AgIAADEAAAAAAAAAAAAQwAUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T16:43:59.172Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -171,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -180,18 +179,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-19T16:35:15.357Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "F:\\PatilDealership project\\PatilDealership\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
               "ToolTip": "F:\\PatilDealership project\\PatilDealership\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-19T16:33:07.157Z",
               "EditorCaption": "",

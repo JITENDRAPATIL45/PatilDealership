@@ -138,6 +138,7 @@ wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\video\videoplayback (2).mp4
+wwwroot\images\icon.png
 F:\PatilDealership project\PatilDealership\wwwroot\css\style.css
 F:\PatilDealership project\PatilDealership\wwwroot\favicon.ico
 F:\PatilDealership project\PatilDealership\wwwroot\js\site.js

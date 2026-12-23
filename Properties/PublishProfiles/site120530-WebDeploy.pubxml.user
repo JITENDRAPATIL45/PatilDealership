@@ -7,7 +7,7 @@ by editing this MSBuild file. In order to learn more about this please visit htt
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
     <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAzOnH+vPFG0KWxmlbQyKaUAAAAAACAAAAAAAQZgAAAAEAACAAAABHx5k+Qqi44WAfhxNxqm5IjJvnqfBGSdu1dJuxuqXmBwAAAAAOgAAAAAIAACAAAACpsYNEjqDn35XZUvldKy+qDPxPGKlo2WaTTdr+Dy6RrSAAAAA7yO2BLfUsCen+ZFYiAa26tD9G3ETPDtFEMTDNqAeUSkAAAAAk4R2i/+bzrnDAr29/dheu3S2iOiop4m8CXqb3J0cDljO1ugMMhGO3uG7SqgxcD7N2/EYA1UnUAhIhnUcvhRYN</EncryptedPassword>
-    <History>True|2026-12-22T12:58:56.9115351Z||;</History>
+    <History>True|2026-12-23T09:35:44.5402991Z||;True|2026-12-22T18:28:56.9115351+05:30||;</History>
     <LastFailureDetails />
   </PropertyGroup>
 </Project>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PatilDealership")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6a4fddb405b0ff87c36fc875a57d01e8e407b1b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da136903979f3cae19516ff5b6ae34258793f8e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("PatilDealership")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PatilDealership")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
